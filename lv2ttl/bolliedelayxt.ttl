@@ -1,6 +1,7 @@
 @prefix doap: <http://usefulinc.com/ns/doap#> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lv2: <http://lv2plug.in/ns/lv2core#> .
+@prefix pg: <http://lv2plug.in/ns/ext/port-groups#> .
 @prefix pprop: <http://lv2plug.in/ns/ext/port-props#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -18,7 +19,7 @@
     a lv2:Plugin, lv2:DelayPlugin, doap:Project;
     doap:license <http://usefulinc.com/doap/licenses/gpl> ;
     doap:maintainer <http://ca9.eu/bollie#me> ;
-    lv2:microVersion 1 ; lv2:minorVersion 0 ;
+    lv2:microVersion 2 ; lv2:minorVersion 0 ;
     doap:name "Bollie Delay XT";
     lv2:optionalFeature lv2:hardRTCapable ;
     lv2:port [
@@ -61,6 +62,7 @@
             lv2:ControlPort ;
         lv2:index 5 ;
         lv2:symbol "CP_TRAILS" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_delay> ;
         lv2:name "Trails" ;
         lv2:default 0 ;
         lv2:minimum 0 ;
@@ -71,6 +73,7 @@
             lv2:ControlPort ;
         lv2:index 6 ;
         lv2:symbol "CP_TEMPO_MODE" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_tempo> ;
         lv2:name "Tempo Mode" ;
         lv2:default 0 ;
         lv2:minimum 0 ;
@@ -90,6 +93,7 @@
             lv2:ControlPort ;
         lv2:index 7 ;
         lv2:symbol "CP_PING_PONG" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_delay> ;
         lv2:name "Ping Pong on" ;
         lv2:default 0 ;
         lv2:minimum 0 ;
@@ -100,6 +104,7 @@
             lv2:ControlPort ;
         lv2:index 8 ;
         lv2:symbol "CP_TEMPO_HOST" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_tempo> ;
         lv2:name "Host/MOD-Tempo";
         lv2:default 120 ;
         lv2:minimum 20 ;
@@ -112,6 +117,7 @@
             lv2:ControlPort ;
         lv2:index 9 ;
         lv2:symbol "CP_TEMPO_USER" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_tempo> ;
         lv2:name "User-Tempo";
         lv2:default 120 ;
         lv2:minimum 20 ;
@@ -122,6 +128,7 @@
             lv2:ControlPort ;
         lv2:index 10 ;
         lv2:symbol "CP_TEMPO_DIV_CH1" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_tempo> ;
         lv2:name "Div. Ch. 1" ;
         lv2:default 3 ;
         lv2:minimum 0 ;
@@ -193,6 +200,7 @@
             lv2:ControlPort ;
         lv2:index 11 ;
         lv2:symbol "CP_TEMPO_DIV_CH2" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_tempo> ;
         lv2:name "Div. Ch. 2" ;
         lv2:default 3 ;
         lv2:minimum 0 ;
@@ -264,6 +272,7 @@
             lv2:ControlPort ;
         lv2:index 12 ;
         lv2:symbol "CP_FB" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_delay> ;
         lv2:name "Feedback" ;
         lv2:default 50.00 ;
         lv2:minimum 0.00 ;
@@ -274,6 +283,7 @@
             lv2:ControlPort ;
         lv2:index 13 ;
         lv2:symbol "CP_CF" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_delay> ;
         lv2:name "Crossfeed" ;
         lv2:default 5.00 ;
         lv2:minimum 0.00 ;
@@ -284,6 +294,7 @@
             lv2:ControlPort ;
         lv2:index 14 ;
         lv2:symbol "CP_GAIN_DRY" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_mix> ;
         lv2:name "Dry Gain" ;
         lv2:default 0.0 ;
         lv2:minimum -97.0 ;
@@ -294,6 +305,7 @@
             lv2:ControlPort ;
         lv2:index 15 ;
         lv2:symbol "CP_GAIN_WET" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_mix> ;
         lv2:name "Wet Gain" ;
         lv2:default -12.0 ;
         lv2:minimum -97.0 ;
@@ -304,6 +316,7 @@
             lv2:ControlPort ;
         lv2:index 16 ;
         lv2:symbol "CP_MOD_ON" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_modulation> ;
         lv2:name "Modulation on" ;
         lv2:default 0 ;
         lv2:minimum 0 ;
@@ -314,6 +327,7 @@
             lv2:ControlPort ;
         lv2:index 17 ;
         lv2:symbol "CP_MOD_PHASE" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_modulation> ;
         lv2:name "Modulation Phase" ;
         lv2:default 0 ;
         lv2:minimum 0 ;
@@ -324,6 +338,7 @@
             lv2:ControlPort ;
         lv2:index 18 ;
         lv2:symbol "CP_MOD_DEPTH" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_modulation> ;
         lv2:name "Mod. Depth" ;
         lv2:default 2.0 ;
         lv2:minimum 0.1 ;
@@ -334,6 +349,7 @@
             lv2:ControlPort ;
         lv2:index 19 ;
         lv2:symbol "CP_MOD_RATE" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_modulation> ;
         lv2:name "Mod. Rate" ;
         lv2:default 0.1 ;
         lv2:minimum 0.1 ;
@@ -345,6 +361,7 @@
             lv2:ControlPort ;
         lv2:index 20 ;
         lv2:symbol "CP_HCF_PRE_ON" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_hcf_pre> ;
         lv2:name "High Cut Pre On" ;
         lv2:default 0 ;
         lv2:minimum 0 ;
@@ -355,6 +372,7 @@
             lv2:ControlPort ;
         lv2:index 21 ;
         lv2:symbol "CP_HCF_PRE_FREQ" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_hcf_pre> ;
         lv2:name "High Cut Pre Freq." ;
         lv2:default 7500.0 ;
         lv2:minimum 200.0 ;
@@ -366,6 +384,7 @@
             lv2:ControlPort ;
         lv2:index 22 ;
         lv2:symbol "CP_HCF_PRE_Q" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_hcf_pre> ;
         lv2:name "High Cut Pre Q." ;
         lv2:default 0.707 ;
         lv2:minimum 0.01 ;
@@ -376,6 +395,7 @@
             lv2:ControlPort ;
         lv2:index 23 ;
         lv2:symbol "CP_LCF_PRE_ON" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_lcf_pre> ;
         lv2:name "Low Cut Pre On" ;
         lv2:default 0 ;
         lv2:minimum 0 ;
@@ -386,6 +406,7 @@
             lv2:ControlPort ;
         lv2:index 24 ;
         lv2:symbol "CP_LCF_PRE_FREQ" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_lcf_pre> ;
         lv2:name "Low Cut Pre Freq." ;
         lv2:default 20.000 ;
         lv2:minimum 20.000 ;
@@ -397,6 +418,7 @@
             lv2:ControlPort ;
         lv2:index 25 ;
         lv2:symbol "CP_LCF_PRE_Q" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_lcf_pre> ;
         lv2:name "Low Cut Pre Q." ;
         lv2:default 0.707 ;
         lv2:minimum 0.01 ;
@@ -407,6 +429,7 @@
             lv2:ControlPort ;
         lv2:index 26 ;
         lv2:symbol "CP_HCF_FB_ON" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_hcf_fb> ;
         lv2:name "High Cut Feedback On" ;
         lv2:default 0 ;
         lv2:minimum 0 ;
@@ -417,6 +440,7 @@
             lv2:ControlPort ;
         lv2:index 27 ;
         lv2:symbol "CP_HCF_FB_FREQ" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_hcf_fb> ;
         lv2:name "High Cut Feedback Freq." ;
         lv2:default 7500.0 ;
         lv2:minimum 200.0 ;
@@ -428,6 +452,7 @@
             lv2:ControlPort ;
         lv2:index 28 ;
         lv2:symbol "CP_HCF_FB_Q" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_hcf_fb> ;
         lv2:name "High Cut Feedback Q." ;
         lv2:default 0.707 ;
         lv2:minimum 0.01 ;
@@ -438,6 +463,7 @@
             lv2:ControlPort ;
         lv2:index 29 ;
         lv2:symbol "CP_LCF_FB_ON" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_lcf_fb> ;
         lv2:name "Low Cut Feedback On" ;
         lv2:default 0 ;
         lv2:minimum 0 ;
@@ -448,6 +474,7 @@
             lv2:ControlPort ;
         lv2:index 30 ;
         lv2:symbol "CP_LCF_FB_FREQ" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_lcf_fb> ;
         lv2:name "Low Cut Feedback Freq." ;
         lv2:default 20.000 ;
         lv2:minimum 20.000 ;
@@ -459,6 +486,7 @@
             lv2:ControlPort ;
         lv2:index 31 ;
         lv2:symbol "CP_LCF_FB_Q" ;
+        pg:group <https://ca9.eu/lv2/bolliedelayxt#group_lcf_fb> ;
         lv2:name "Low Cut Feedback Q." ;
         lv2:default 0.707 ;
         lv2:minimum 0.01 ;
@@ -477,3 +505,43 @@
     ] ;
     rdfs:comment '''This stereo tempo delay features high pass and low pass filters as well as host tempo. This extended version features also modulation and clickless bypass as well als a trail mode. Be careful with the latter, as it will only fade out the signal to the delay buffers. Dry gain will be left untouched then and processing will continue to work in the background. 
     Enjoy! :-) And feedback is always welcome.''' .
+
+<https://ca9.eu/lv2/bolliedelayxt#group_tempo>
+    a pg:InputGroup ;
+    lv2:name "Tempo" ;
+    lv2:symbol "group_tempo" .
+
+<https://ca9.eu/lv2/bolliedelayxt#group_delay>
+    a pg:InputGroup ;
+    lv2:name "Delay" ;
+    lv2:symbol "group_delay" .
+
+<https://ca9.eu/lv2/bolliedelayxt#group_mix>
+    a pg:InputGroup ;
+    lv2:name "Mix" ;
+    lv2:symbol "group_mix" .
+
+<https://ca9.eu/lv2/bolliedelayxt#group_modulation>
+    a pg:InputGroup ;
+    lv2:name "Modulation" ;
+    lv2:symbol "group_modulation" .
+
+<https://ca9.eu/lv2/bolliedelayxt#group_hcf_pre>
+    a pg:InputGroup ;
+    lv2:name "High cut (delay input)" ;
+    lv2:symbol "group_hcf_pre" .
+
+<https://ca9.eu/lv2/bolliedelayxt#group_lcf_pre>
+    a pg:InputGroup ;
+    lv2:name "Low cut (delay input)" ;
+    lv2:symbol "group_lcf_pre" .
+
+<https://ca9.eu/lv2/bolliedelayxt#group_hcf_fb>
+    a pg:InputGroup ;
+    lv2:name "High cut (feedback)" ;
+    lv2:symbol "group_hcf_fb" .
+
+<https://ca9.eu/lv2/bolliedelayxt#group_lcf_fb>
+    a pg:InputGroup ;
+    lv2:name "Low cut (feedback)" ;
+    lv2:symbol "group_lcf_fb" .
