@@ -28,3 +28,5 @@
   steps: 4 xruns once, in the step that switched all 4 filters on together (DSP avg 21%); none in the other steps.
   Not reproduced: 11 more switch-ons (each filter alone, then all 4 together 3 times, left running): 0 new xruns,
   DSP 16-23%. Cause unknown. Log: ~/mod-workdir-logs/test-bollie-duo-77806af.txt
+- Later the same day: write access to `mod-audio/bolliedelayxt.lv2` works (`push: true`). Bollie's `develop` pushed to
+  the fork unchanged (`49c4885`, the store's pin; compare: identical), and `joao/main-store` pushed (`f0883c8`).
