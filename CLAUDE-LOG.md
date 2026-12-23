@@ -23,3 +23,8 @@
 - MOD Duo X v1.14.0.3373, 128 frames, local modduox-new build: same test as the Dwarf at `bf49932` and again at `77806af`:
   0 xruns in all steps (DSP 7-9.5%), manual and both images served identical to the build, 8 groups, no broken images.
   Logs: ~/mod-workdir-logs/test-bollie-duox-{bf49932,77806af}.txt. Factory presets: João, later.
+- MOD Duo v1.14.0.3364, 128 frames, local modduo-new build at `77806af` (not installed there before): loads as 0.2,
+  8 groups, manual, screenshot and thumbnail served identical to the build, forum link, no broken images. Same test
+  steps: 4 xruns once, in the step that switched all 4 filters on together (DSP avg 21%); none in the other steps.
+  Not reproduced: 11 more switch-ons (each filter alone, then all 4 together 3 times, left running): 0 new xruns,
+  DSP 16-23%. Cause unknown. Log: ~/mod-workdir-logs/test-bollie-duo-77806af.txt
