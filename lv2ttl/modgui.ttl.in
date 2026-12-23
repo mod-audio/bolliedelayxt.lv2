@@ -12,6 +12,7 @@
         modgui:brand "Bollie" ;
         modgui:label "Delay XT" ;
         modgui:discussionURL <https://forum.mod.audio/t/bollie-delay-xt-getting-out-of-beta/9208> ;
+        modgui:documentation <modgui/manual.html> ;
         modgui:monitoredOutputs [
             lv2:symbol "CP_TEMPO_OUT" ;
         ] ; 

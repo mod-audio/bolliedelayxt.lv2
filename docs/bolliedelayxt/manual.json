@@ -1,0 +1,36 @@
+{
+  "title": "Bollie Delay XT",
+  "eyebrow": "Bollie · Plugin manual",
+  "tagline": "A stereo tempo delay with filters in the repeats.",
+  "subtitle": "Stereo delay for MOD Dwarf, MOD Duo X and MOD Duo",
+  "badges": [
+    "Stereo delay",
+    "Tempo sync · 15 note values",
+    "Ping pong · Crossfeed",
+    "Modulation",
+    "4 filters"
+  ],
+  "edition": "User manual · December 2026 edition · DRAFT",
+  "version": "0.2",
+  "hero": "images/bollie-delay-xt-panel.webp",
+  "brand": "#26282b",
+  "brand2": "#16171a",
+  "accent": "#b8661f",
+  "accentDark": "#e08a3c",
+  "colors": [
+    "#e08a3c",
+    "#2b6cb0",
+    "#3d9970",
+    "#9b5de5"
+  ],
+  "links": [
+    {
+      "label": "Forum thread",
+      "url": "https://forum.mod.audio/t/bollie-delay-xt-getting-out-of-beta/9208"
+    },
+    {
+      "label": "Source code",
+      "url": "https://github.com/MrBollie/bolliedelayxt.lv2"
+    }
+  ]
+}

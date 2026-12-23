@@ -1,0 +1,20 @@
+# CLAUDE-LOG — mod-audio/bolliedelayxt.lv2 (MOD's fork of MrBollie/bolliedelayxt.lv2)
+
+## 2026-12-23 — João (Plugin Manager), MacBook: main-store preparation (branch joao/main-store, from upstream develop 49c4885)
+
+- `b980808` TTL: 8 port groups (Tempo, Delay, Mix, Modulation, high/low cut on the delay input, high/low cut in the
+  feedback loop; 27 controls, bypass and the tempo display left out), `modgui:discussionURL <https://forum.mod.audio/t/bollie-delay-xt-getting-out-of-beta/9208>`
+  (forum thread from João), `lv2:microVersion` 1 -> 2 (0.1 -> 0.2).
+- `5fd4c1c` modgui: the on/off switch showed lever down while the plugin was on (Rom, forum t/9208 #4); its two frames
+  swapped. Checked in MOD UI on the Dwarf: active = top frame (lever up), bypassed = bottom frame.
+- HTML manual DRAFT `docs/bolliedelayxt/` (manual.md, manual.json, build_manual.py, panel picture captured from MOD UI
+  on the Dwarf), built with Paulo Moura Silva's builder (SrMouraSilva/plugins-lv2 212147e, tools/manual) into
+  `docs/bolliedelayxt/0.2/manual.html` and `modgui/manual.html`; `modgui:documentation <modgui/manual.html>`.
+  "To check" boxes and the DRAFT marks must go before it ships (rule 2026-12-09).
+- Local build (moddwarf-new, working tree, scratch recipe ~/mod-workdir-logs/bolliexmt-local) tested on a MOD Dwarf
+  v1.14.0.3373, 128 frames: loads as 0.2, 8 groups, manual served identical to the build, discussionURL reaches MOD UI,
+  ping pong, modulation + phase, 4 filters, divisions 1/2..1/32., user tempo 20 and 1000, feedback/crossfeed 99,
+  trails + bypass, bypass toggles: no xrun while running (DSP 15-20%); 1 xrun while adding the plugin in one of two
+  runs. GUI: no broken images. Logs: ~/mod-workdir-logs/test-bollie-dwarf-{b980808,final}.txt
+- No factory presets yet. Not pushed: no write access to mod-audio/bolliedelayxt.lv2 (exists since 2026-11-27, only
+  master; push 403).
