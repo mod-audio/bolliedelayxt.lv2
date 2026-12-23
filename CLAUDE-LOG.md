@@ -18,3 +18,8 @@
   runs. GUI: no broken images. Logs: ~/mod-workdir-logs/test-bollie-dwarf-{b980808,final}.txt
 - No factory presets yet. Not pushed: no write access to mod-audio/bolliedelayxt.lv2 (exists since 2026-11-27, only
   master; push 403).
+- `77806af` modgui: new screenshot (649x499) and thumbnail (83x64), captured from MOD UI on the Duo X (plugin alone,
+  transparent background, jacks hidden), replacing the 2017 ones (old values, lever-down switch). João: replace it.
+- MOD Duo X v1.14.0.3373, 128 frames, local modduox-new build: same test as the Dwarf at `bf49932` and again at `77806af`:
+  0 xruns in all steps (DSP 7-9.5%), manual and both images served identical to the build, 8 groups, no broken images.
+  Logs: ~/mod-workdir-logs/test-bollie-duox-{bf49932,77806af}.txt. Factory presets: João, later.
