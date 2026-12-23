@@ -89,6 +89,15 @@
     z-index:30;
 }
 
+/* The on/off switch: MOD UI marks it "on" while the plugin is bypassed, so its frames are the other way round than for
+   the other switches: lever up = plugin on, lever down = bypassed (forum t/9208 #4) */
+.bolliedelayxt .mod-toggle.bypass {
+    background-position: top center;
+}
+.bolliedelayxt .mod-toggle.bypass.on {
+    background-position: bottom center !important;
+}
+
 
 /* = KNOBS
 ================================================ */
