@@ -1,7 +1,56 @@
 @prefix lv2:  <http://lv2plug.in/ns/lv2core#> .
+@prefix pset: <http://lv2plug.in/ns/ext/presets#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://ca9.eu/lv2/bolliedelayxt>
 	a lv2:Plugin ;
 	lv2:binary <bolliedelayxt@LIB_EXT@>  ;
 	rdfs:seeAlso <bolliedelayxt.ttl>, <modgui.ttl> .
+
+<default-preset>
+    a pset:Preset ;
+    lv2:appliesTo <https://ca9.eu/lv2/bolliedelayxt> ;
+    rdfs:label "Default" ;
+    rdfs:seeAlso <default-preset.ttl> .
+
+<dark_echo-preset>
+    a pset:Preset ;
+    lv2:appliesTo <https://ca9.eu/lv2/bolliedelayxt> ;
+    rdfs:label "Dark Echo" ;
+    rdfs:seeAlso <dark_echo-preset.ttl> .
+
+<dotted_eighth-preset>
+    a pset:Preset ;
+    lv2:appliesTo <https://ca9.eu/lv2/bolliedelayxt> ;
+    rdfs:label "Dotted Eighth" ;
+    rdfs:seeAlso <dotted_eighth-preset.ttl> .
+
+<wide_stereo-preset>
+    a pset:Preset ;
+    lv2:appliesTo <https://ca9.eu/lv2/bolliedelayxt> ;
+    rdfs:label "Wide Stereo" ;
+    rdfs:seeAlso <wide_stereo-preset.ttl> .
+
+<ping_pong-preset>
+    a pset:Preset ;
+    lv2:appliesTo <https://ca9.eu/lv2/bolliedelayxt> ;
+    rdfs:label "Ping Pong" ;
+    rdfs:seeAlso <ping_pong-preset.ttl> .
+
+<slapback-preset>
+    a pset:Preset ;
+    lv2:appliesTo <https://ca9.eu/lv2/bolliedelayxt> ;
+    rdfs:label "Slapback" ;
+    rdfs:seeAlso <slapback-preset.ttl> .
+
+<ambient_wash-preset>
+    a pset:Preset ;
+    lv2:appliesTo <https://ca9.eu/lv2/bolliedelayxt> ;
+    rdfs:label "Ambient Wash" ;
+    rdfs:seeAlso <ambient_wash-preset.ttl> .
+
+<radio_echo-preset>
+    a pset:Preset ;
+    lv2:appliesTo <https://ca9.eu/lv2/bolliedelayxt> ;
+    rdfs:label "Radio Echo" ;
+    rdfs:seeAlso <radio_echo-preset.ttl> .
