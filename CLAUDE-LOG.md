@@ -30,3 +30,17 @@
   DSP 16-23%. Cause unknown. Log: ~/mod-workdir-logs/test-bollie-duo-77806af.txt
 - Later the same day: write access to `mod-audio/bolliedelayxt.lv2` works (`push: true`). Bollie's `develop` pushed to
   the fork unchanged (`49c4885`, the store's pin; compare: identical), and `joao/main-store` pushed (`f0883c8`).
+
+## 2026-12-28 — João (MacBook) — manual draft reviewed by João
+- `docs/bolliedelayxt/`: controls section as in the TimeWarp manual (`make_controls.py`), two drawn animations
+  (`make_animations.py`: ping pong, filters), label "HCF on (FB)" corrected, "guitar" replaced by "instrument". João:
+  content OK. Five "To check" boxes left (units, listening).
+- From the code, not tested: Ping Pong on, then off while running, leaves Feedback at 0 until its knob moves (`run()`
+  sets `tgt_fb = 0` and does not reset `cur_cp_fb`).
+- Not committed: João commits manuals only with the release. Not online.
+
+## 2026-12-30 — João (MacBook) — presets, Feedback fix and manual checks
+- João on the Dwarf: 8 presets OK, quick start, pitch sweep, Trails and tap tempo OK. Tap tempo = the pedalboard's BPM
+  (Transport window) on a footswitch, not a control of the plugin; transport may be stopped. Manual corrected, presets
+  added to the recipes, all review boxes and draft marks removed. Manual not committed yet.
+- João approved the one-line Feedback fix (Ping Pong left Feedback at 0) for the release and the courtesy PR.
