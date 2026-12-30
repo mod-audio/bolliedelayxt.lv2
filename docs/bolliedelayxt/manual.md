@@ -2,7 +2,7 @@
 
 **A stereo tempo delay with filters in the repeats.** A plugin by Bollie.
 
-For Bollie Delay XT 0.2 · December 2026 edition
+For Bollie Delay XT 1.0 · December 2026 edition
 
 ## 1. What Bollie Delay XT does
 
@@ -258,7 +258,7 @@ The longest note value is a dotted half (1/2.), three beats. At the lowest tempo
 | Modulation | Depth 0.1 to 5 ms, Rate 0.1 to 3 Hz, phase shift between sides |
 | Filters | High cut 200 to 22000 Hz, low cut 20 to 2000 Hz, Quality 0.01 to 1.4, on the input and in the feedback loop |
 | Bypass | 50 ms fade, or Trails |
-| Version | 0.2 |
+| Version | 1.0 |
 | Author | Bollie (Thomas Ebeling) |
 | Licence | GPL-3.0 |
 | Forum | [Bollie Delay XT](https://forum.mod.audio/t/bollie-delay-xt-getting-out-of-beta/9208) |

@@ -44,3 +44,5 @@
   (Transport window) on a footswitch, not a control of the plugin; transport may be stopped. Manual corrected, presets
   added to the recipes, all review boxes and draft marks removed. Manual not committed yet.
 - João approved the one-line Feedback fix (Ping Pong left Feedback at 0) for the release and the courtesy PR.
+- Version 0.2 → 1.0 for the main store (João): only the version numbers and the manual's address change, no code. Final
+  unit tests (0 xruns on Dwarf, Duo X, Duo) were done with the same code numbered 0.2.
