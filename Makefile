@@ -17,7 +17,7 @@ build: bolliedelayxt
 # --------------------------------------------------------------
 # bolliedelayxt build rules
 
-bolliedelayxt: $(BUILDDIR) $(BUILDDIR)/bolliedelayxt$(LIB_EXT) $(BUILDDIR)/manifest.ttl $(BUILDDIR)/modgui.ttl $(BUILDDIR)/bolliedelayxt.ttl $(BUILDDIR)/modgui
+bolliedelayxt: $(BUILDDIR) $(BUILDDIR)/bolliedelayxt$(LIB_EXT) $(BUILDDIR)/manifest.ttl $(BUILDDIR)/modgui.ttl $(BUILDDIR)/bolliedelayxt.ttl presets $(BUILDDIR)/modgui
 
 $(BUILDDIR):
 	mkdir -p $(BUILDDIR)
@@ -39,6 +39,9 @@ $(BUILDDIR)/modgui.ttl: lv2ttl/modgui.ttl.in
 
 $(BUILDDIR)/bolliedelayxt.ttl: lv2ttl/bolliedelayxt.ttl
 	cp $< $@
+
+presets: $(BUILDDIR)
+	cp lv2ttl/*-preset.ttl $(BUILDDIR)/
 
 $(BUILDDIR)/modgui: modgui
 	mkdir -p $@ 

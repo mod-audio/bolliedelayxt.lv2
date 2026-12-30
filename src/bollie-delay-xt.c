@@ -605,6 +605,8 @@ static void run(LV2_Handle instance, uint32_t n_samples) {
     else {
         // ping pong mode. We don't want any FB here
         tgt_fb = 0;
+        // Apply the feedback control again when ping pong is switched off
+        self->cur_cp_fb = -1.f;
     }
     
     // Crossfeed
